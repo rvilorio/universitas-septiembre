@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma Semana Universitas XXI en ISFODOSU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilo para la barra de desplazamiento en webkit (Chrome, Safari) */
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+        .participant-item {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 p-4 sm:p-6 md:p-8">
+    <div class="max-w-7xl mx-auto bg-white rounded-2xl shadow-lg overflow-hidden">
+        <header class="bg-blue-800 text-white p-6 sm:p-8">
+            <h1 class="text-2xl sm:text-3xl font-bold">Cronograma: Semana Universitas XXI en ISFODOSU</h1>
+            <p class="mt-2 text-blue-200 text-sm sm:text-base">
+                <strong>Fecha:</strong> 15 al 19 de septiembre de 2025 | 
+                <strong>Lugar:</strong> ISFODOSU – Santo Domingo (presencial) + sesiones remotas
+            </p>
+        </header>
+
+        <main class="p-4 sm:p-6 md:p-8">
+            <div class="overflow-x-auto custom-scrollbar">
+                <table id="schedule-table" class="w-full min-w-[1000px] text-sm text-left">
+                    <thead class="bg-slate-50 border-b border-slate-200">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Día</th>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Hora</th>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Módulo</th>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Actividad</th>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Participantes</th>
+                            <th scope="col" class="px-6 py-4 font-semibold text-slate-700 tracking-wider">Modalidad</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <!-- Lunes 15 -->
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Lunes 15">
+                            <td class="px-6 py-4 font-semibold text-blue-800 align-top" rowspan="3">Lunes 15</td>
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 10:00</td>
+                            <td class="px-6 py-4 align-top">-</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Sesión de apertura</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-lunes-0">
+                                <ol class="list-decimal list-inside">
+                                    <li>Dra. Nurys del Carmen González Durán</li>
+                                    <li>Vicerrectoras Nacionales</li>
+                                    <li>Vicerrectoras ejecutivas de Santo Domingo (FEM y EMH)</li>
+                                    <li>Ramón Vilorio</li>
+                                    <li>Patricia Mora</li>
+                                    <li>Miosotis de la Rosa</li>
+                                    <li>Emilk Aquino</li>
+                                    <li>Alfonso Jiménez</li>
+                                    <li>Miguel Ángel Pavón</li>
+                                    <li>Lina Ospina</li>
+                                    <li>Katherine Labrador</li>
+                                    <li>Juan Camilo Galeano</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Lunes 15">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">10:30 a 12:00</td>
+                            <td class="px-6 py-4 font-medium bg-amber-50 text-amber-800 align-top">Portal Alumni</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Reinducción funcional CMS</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-lunes-1">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Mabel Valdez</li>
+                                    <li>Encargados de Egresados de los recintos</li>
+                                    <li>Jumeiris Ruiz</li>
+                                    <li>Griseandro Pérez</li>
+                                    <li>Zaida García</li>
+                                    <li>Máxima Rodríguez</li>
+                                    <li>Yageidy Batista</li>
+                                    <li>Omar Tejada</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Darling De la Rosa</li>
+                                    <li>Jonás Díaz</li>
+                                    <li>Rafael Paulino</li>
+                                    <li>Manuel de Jesús Cruz</li>
+                                    <li>Joseline González</li>
+                                    <li>Catherina Giannecchini</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Lunes 15">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">14:00 a 16:00</td>
+                            <td class="px-6 py-4 font-medium bg-amber-50 text-amber-800 align-top">Portal Alumni</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Pruebas funcionales (Taller práctico)</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-lunes-2">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Mabel Valdez</li>
+                                    <li>Encargados de Egresados de los recintos</li>
+                                    <li>Jumeiris Ruiz</li>
+                                    <li>Griseandro Pérez</li>
+                                    <li>Zaida García</li>
+                                    <li>Máxima Rodríguez</li>
+                                    <li>Yageidy Batista</li>
+                                    <li>Omar Tejada</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Darling De la Rosa</li>
+                                    <li>Jonás Díaz</li>
+                                    <li>Rafael Paulino</li>
+                                    <li>Manuel de Jesús Cruz</li>
+                                    <li>Joseline González</li>
+                                    <li>Catherina Giannecchini</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        
+                        <!-- Martes 16 -->
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200 border-t-4 border-slate-200" data-day="Martes 16">
+                            <td class="px-6 py-4 font-semibold text-blue-800 align-top" rowspan="4">Martes 16</td>
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 10:30</td>
+                            <td class="px-6 py-4 align-top">-</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Sesión informativa sobre despliegue SaaS en AWS</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-martes-0">
+                                <ol class="list-decimal list-inside">
+                                    <li>Carlos Quiroga</li>
+                                    <li>Víctor Peña</li>
+                                    <li>Emilk Aquino</li>
+                                    <li>Eddy Almonte</li>
+                                    <li>Rosviannis Barreiro</li>
+                                    <li>Michael Selmo</li>
+                                    <li>Diego Molineaux</li>
+                                    <li>Yeison Matos</li>
+                                    <li>Gustavo Frías</li>
+                                    <li>Randy Cabrera</li>
+                                    <li>Joel Encarnación</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-teal-100 text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                    Híbrida
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Martes 16">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 10:00</td>
+                            <td class="px-6 py-4 font-medium bg-green-50 text-green-800 align-top">APP</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Activación de la App y el carné (Pruebas de autenticación)</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-martes-1">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Patricia Mora</li>
+                                    <li>Miosotis De la Rosa</li>
+                                    <li>Rafel Paulino</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Jonas Díaz</li>
+                                    <li>Emilk Aquino</li>
+                                    <li>Diego Molineaux</li>
+                                    <li>Michael Selmo</li>
+                                    <li>Manuel Cruz</li>
+                                    <li>Joseline González</li>
+                                    <li>Caterina Giannecchini</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Martes 16">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">10:00 a 12:00</td>
+                            <td class="px-6 py-4 font-medium bg-green-50 text-green-800 align-top">APP</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Reinducción a usuarios gestores del CMS</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-martes-2">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Patricia Mora</li>
+                                    <li>Miosotis De la Rosa</li>
+                                    <li>Rafel Paulino</li>
+                                    <li>y el mismo equipo de la sesión anterior.</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Martes 16">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">14:00 a 16:00</td>
+                            <td class="px-6 py-4 align-top">-</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Presentación funcional módulo de Datos Agregados</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-martes-3">
+                                <ol class="list-decimal list-inside">
+                                    <li>Carolina Avellaneda</li>
+                                    <li>Ximena López</li>
+                                    <li>Duván Cruz</li>
+                                    <li>Vicerrectores y Directores Académicos</li>
+                                    <li>Yanina Vásquez</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-teal-100 text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                    Híbrida
+                                </span>
+                            </td>
+                        </tr>
+
+                        <!-- Miércoles 17 -->
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200 border-t-4 border-slate-200" data-day="Miércoles 17">
+                            <td class="px-6 py-4 font-semibold text-blue-800 align-top" rowspan="3">Miércoles 17</td>
+                            <td class="px-6 py-4 whitespace-nowrap align-top">9:00 a 11:00</td>
+                            <td class="px-6 py-4 font-medium bg-rose-50 text-rose-800 align-top">Registro de asistencia</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Reinducción a docentes y directores (Taller práctico)</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-miercoles-0">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Vicerrectoria Académica</li>
+                                    <li>Islen Rodriguez</li>
+                                    <li>Katherine Guerrero</li>
+                                    <li>Vicerrectoría de Investigación y Posgrado</li>
+                                    <li>Maribel Nuñez</li>
+                                    <li>Milagros Luna</li>
+                                    <li>Directores Académicos (6)</li>
+                                    <li>Coordinadores de Ciencia y Tecnología de los recintos (6)</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Francisco Medina</li>
+                                    <li>Joseline Gonzalez</li>
+                                    <li>Manuel Cruz</li>
+                                    <li>Yanina Vásquez</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Miércoles 17">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">11:00 a 12:00</td>
+                            <td class="px-6 py-4 font-medium bg-sky-50 text-sky-800 align-top">Portal académico</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Pruebas de autenticación</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-miercoles-1">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Responsable técnico UXXI</li>
+                                    <li>Patricia Mora</li>
+                                    <li>Miosotis De la Rosa</li>
+                                    <li>Rafael Paulino</li>
+                                    <li>Alfonso Jiménez</li>
+                                    <li>Manuel Cruz</li>
+                                    <li>Joseline González</li>
+                                    <li>Eddy Almonte</li>
+                                    <li>Rossviannis Barreiro</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Miércoles 17">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">14:00 a 16:00</td>
+                            <td class="px-6 py-4 font-medium bg-sky-50 text-sky-800 align-top">Portal académico</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Reinducción a usuarios gestores (Taller práctico)</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-miercoles-2">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Patricia Mora</li>
+                                    <li>Miosotis De la Rosa</li>
+                                    <li>Rafel Paulino</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Francisco Medina</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+
+                        <!-- Jueves 18 -->
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200 border-t-4 border-slate-200" data-day="Jueves 18">
+                            <td class="px-6 py-4 font-semibold text-blue-800 align-top" rowspan="3">Jueves 18</td>
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 10:00</td>
+                            <td class="px-6 py-4 font-medium bg-amber-50 text-amber-800 align-top">Portal Alumni</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Espacio para posibles dudas de la sesión del lunes</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-jueves-0">
+                                <ol class="list-decimal list-inside">
+                                    <li>Katherine Labrador</li>
+                                    <li>Encargados de Egresados de los recintos</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Darling De la Rosa</li>
+                                    <li>Rafael Paulino</li>
+                                    <li>Jonás Díaz</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Jueves 18">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 11:30</td>
+                            <td class="px-6 py-4 align-top">-</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Taller práctico Módulo de Datos Agregados (Oracle)</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-jueves-1">
+                                <ol class="list-decimal list-inside">
+                                    <li>Carolina Avellaneda</li>
+                                    <li>Ximena López</li>
+                                    <li>Duván Cruz</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Michael Selmo</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Darling De la Rosa</li>
+                                    <li>Jonás Diaz</li>
+                                    <li>Diego Molineaux</li>
+                                    <li>Emilk Aquino</li>
+                                    <li>Manuel Cruz</li>
+                                    <li>Yanina Vásquez</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-teal-100 text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                    Híbrido
+                                </span>
+                            </td>
+                        </tr>
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200" data-day="Jueves 18">
+                            <td class="px-6 py-4 whitespace-nowrap align-top">14:00 a 16:00</td>
+                            <td class="px-6 py-4 font-medium bg-indigo-50 text-indigo-800 align-top">BiPublisher</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Sesión formativa</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-jueves-2">
+                                <ol class="list-decimal list-inside">
+                                    <li>Carolina Avellaneda</li>
+                                    <li>Ximena López</li>
+                                    <li>Duván Cruz</li>
+                                    <li>Joel Encarnación</li>
+                                    <li>Michael Selmo</li>
+                                    <li>Roberto Mayi</li>
+                                    <li>Darling De la Rosa</li>
+                                    <li>Jonás Diaz</li>
+                                    <li>Diego Molineaux</li>
+                                    <li>Emilk Aquino</li>
+                                    <li>Manuel Cruz</li>
+                                    <li>Yanina Vásquez</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-teal-100 text-teal-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                    Híbrido
+                                </span>
+                            </td>
+                        </tr>
+
+                        <!-- Viernes 19 -->
+                        <tr class="activity-row hover:bg-slate-50 transition-colors duration-200 border-t-4 border-slate-200" data-day="Viernes 19">
+                            <td class="px-6 py-4 font-semibold text-blue-800 align-top">Viernes 19</td>
+                            <td class="px-6 py-4 whitespace-nowrap align-top">8:30 a 10:30</td>
+                            <td class="px-6 py-4 align-top">-</td>
+                            <td class="px-6 py-4 font-medium align-top activity-name">Acto oficial de lanzamiento del Despliegue Digital ISFODOSU</td>
+                            <td class="px-6 py-4 text-slate-600 align-top participants-cell" id="participants-viernes-0">
+                                <ol class="list-decimal list-inside">
+                                    <li>Equipo UXXI</li>
+                                    <li>Equipo ISFODOSU</li>
+                                    <li>Comunidad universitaria</li>
+                                </ol>
+                            </td>
+                            <td class="px-6 py-4 align-top">
+                                <span class="inline-flex items-center bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-1 rounded-full">
+                                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                    Presencial (acto público)
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Contenedor principal de la sección de gestión -->
+            <div class="mt-12 pt-8 border-t border-slate-200">
+                <!-- Sección de Login -->
+                <section id="login-section">
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-800">Control de Acceso</h2>
+                    <p class="mt-2 text-slate-600">Por favor, inicie sesión para gestionar los participantes.</p>
+                    <form id="login-form" class="mt-4 max-w-sm space-y-4">
+                        <div>
+                            <label for="email-input" class="block text-sm font-medium text-slate-700">Correo Electrónico</label>
+                            <input type="email" id="email-input" required class="mt-1 block w-full p-2 border border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="password-input" class="block text-sm font-medium text-slate-700">Contraseña</label>
+                            <input type="password" id="password-input" required class="mt-1 block w-full p-2 border border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <p id="login-error" class="text-sm text-red-600"></p>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-semibold px-4 py-2 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors">
+                            Acceder
+                        </button>
+                    </form>
+                </section>
+
+                <!-- Sección para gestionar participantes (oculta por defecto) -->
+                <section id="management-wrapper" class="hidden">
+                    <div class="flex justify-between items-center">
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-800">Gestionar Participantes</h2>
+                        <button id="logout-btn" class="bg-slate-200 text-slate-700 font-semibold px-4 py-2 rounded-md hover:bg-slate-300 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-slate-400 transition-colors">
+                            Cerrar Sesión
+                        </button>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Controles de selección -->
+                        <div class="space-y-4">
+                            <div>
+                                <label for="day-select" class="block text-sm font-medium text-slate-700 mb-1">1. Seleccione el día</label>
+                                <select id="day-select" class="block w-full p-2 border border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                                    <option value="">-- Elija un día --</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="activity-select" class="block text-sm font-medium text-slate-700 mb-1">2. Seleccione la actividad</label>
+                                <select id="activity-select" class="block w-full p-2 border border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500" disabled>
+                                    <option>-- Primero elija un día --</option>
+                                </select>
+                            </div>
+                            <div id="add-participant-form" class="hidden pt-4 space-y-2">
+                                <label for="participant-name-input" class="block text-sm font-medium text-slate-700">3. Añadir nuevo participante</label>
+                                <div class="flex items-center gap-2">
+                                    <input type="text" id="participant-name-input" placeholder="Nombre del participante" class="flex-grow p-2 border border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                                    <button id="add-participant-btn" class="bg-blue-600 text-white font-semibold px-4 py-2 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-colors">
+                                        Añadir
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Lista de participantes -->
+                        <div id="participant-management-area" class="hidden">
+                             <h3 class="font-semibold text-slate-700">Participantes de la actividad seleccionada:</h3>
+                             <div id="participants-list-container" class="mt-2 p-4 border border-slate-200 rounded-lg bg-slate-50 h-64 overflow-y-auto">
+                                <p id="participants-placeholder" class="text-slate-500">Seleccione una actividad para ver los participantes.</p>
+                                <ol id="participants-list" class="space-y-2 list-decimal list-inside"></ol>
+                             </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- ELEMENTOS DEL DOM ---
+            const loginSection = document.getElementById('login-section');
+            const managementWrapper = document.getElementById('management-wrapper');
+            const loginForm = document.getElementById('login-form');
+            const emailInput = document.getElementById('email-input');
+            const passwordInput = document.getElementById('password-input');
+            const loginError = document.getElementById('login-error');
+            const logoutBtn = document.getElementById('logout-btn');
+
+            const daySelect = document.getElementById('day-select');
+            const activitySelect = document.getElementById('activity-select');
+            const participantManagementArea = document.getElementById('participant-management-area');
+            const addParticipantForm = document.getElementById('add-participant-form');
+            const participantNameInput = document.getElementById('participant-name-input');
+            const addParticipantBtn = document.getElementById('add-participant-btn');
+            const participantsList = document.getElementById('participants-list');
+            const participantsPlaceholder = document.getElementById('participants-placeholder');
+            const allActivityRows = document.querySelectorAll('.activity-row');
+
+            // --- CREDENCIALES ---
+            const validEmail = 'evilorio@gmail.com';
+            const validPassword = 'Vilorio23*';
+
+            // --- INICIALIZACIÓN ---
+            const days = [...new Set(Array.from(allActivityRows).map(row => row.dataset.day))];
+            days.forEach(day => {
+                const option = document.createElement('option');
+                option.value = day;
+                option.textContent = day;
+                daySelect.appendChild(option);
+            });
+
+            // --- MANEJADORES DE EVENTOS ---
+            loginForm.addEventListener('submit', handleLogin);
+            logoutBtn.addEventListener('click', handleLogout);
+            daySelect.addEventListener('change', populateActivitySelect);
+            activitySelect.addEventListener('change', displayParticipants);
+            addParticipantBtn.addEventListener('click', addParticipant);
+            participantsList.addEventListener('click', handleRemoveParticipant);
+
+            // --- FUNCIONES DE AUTENTICACIÓN ---
+            
+            function handleLogin(event) {
+                event.preventDefault();
+                const email = emailInput.value;
+                const password = passwordInput.value;
+
+                if (email === validEmail && password === validPassword) {
+                    loginSection.classList.add('hidden');
+                    managementWrapper.classList.remove('hidden');
+                    loginError.textContent = '';
+                } else {
+                    loginError.textContent = 'Correo o contraseña incorrectos.';
+                }
+            }
+
+            function handleLogout() {
+                managementWrapper.classList.add('hidden');
+                loginSection.classList.remove('hidden');
+                passwordInput.value = '';
+                resetParticipantView();
+                daySelect.value = '';
+                activitySelect.innerHTML = '<option>-- Primero elija un día --</option>';
+                activitySelect.disabled = true;
+            }
+
+            // --- FUNCIONES DE GESTIÓN DE PARTICIPANTES ---
+
+            function populateActivitySelect() {
+                const selectedDay = daySelect.value;
+                activitySelect.innerHTML = '<option value="">-- Primero elija un día --</option>';
+                activitySelect.disabled = true;
+                resetParticipantView();
+
+                if (!selectedDay) return;
+
+                const activitiesForDay = Array.from(allActivityRows).filter(row => row.dataset.day === selectedDay);
+                
+                activitySelect.innerHTML = '<option value="">-- Seleccione una actividad --</option>';
+                activitiesForDay.forEach(row => {
+                    const activityName = row.querySelector('.activity-name').textContent.trim();
+                    const participantsCellId = row.querySelector('.participants-cell').id;
+                    const option = document.createElement('option');
+                    option.value = participantsCellId;
+                    option.textContent = activityName;
+                    activitySelect.appendChild(option);
+                });
+                activitySelect.disabled = false;
+            }
+
+            function displayParticipants() {
+                const selectedActivityCellId = activitySelect.value;
+                participantsList.innerHTML = '';
+
+                if (!selectedActivityCellId) {
+                    resetParticipantView();
+                    return;
+                }
+                
+                participantManagementArea.classList.remove('hidden');
+                addParticipantForm.classList.remove('hidden');
+
+                const participantsCell = document.getElementById(selectedActivityCellId);
+                const participantLIs = participantsCell.querySelectorAll('ol > li');
+                const participantsArray = Array.from(participantLIs).map(li => li.textContent.trim());
+
+                if (participantsArray.length > 0 && participantsArray[0]) {
+                    participantsPlaceholder.classList.add('hidden');
+                    participantsArray.forEach(name => {
+                        const li = document.createElement('li');
+                        li.className = 'participant-item flex justify-between items-center bg-white p-2 rounded-md shadow-sm';
+                        li.innerHTML = `
+                            <span>${name.trim()}</span>
+                            <button class="remove-btn text-red-500 hover:text-red-700 font-bold text-lg" data-name="${name.trim()}">&times;</button>
+                        `;
+                        participantsList.appendChild(li);
+                    });
+                } else {
+                    participantsPlaceholder.textContent = 'No hay participantes para esta actividad.';
+                    participantsPlaceholder.classList.remove('hidden');
+                }
+            }
+
+            function addParticipant() {
+                const newName = participantNameInput.value.trim();
+                const selectedActivityCellId = activitySelect.value;
+
+                if (!newName || !selectedActivityCellId) return;
+
+                const participantsCell = document.getElementById(selectedActivityCellId);
+                let list = participantsCell.querySelector('ol');
+
+                if (!list) {
+                    list = document.createElement('ol');
+                    list.className = 'list-decimal list-inside';
+                    participantsCell.innerHTML = '';
+                    participantsCell.appendChild(list);
+                }
+                
+                const newLi = document.createElement('li');
+                newLi.textContent = newName;
+                list.appendChild(newLi);
+                
+                participantNameInput.value = '';
+                displayParticipants();
+            }
+            
+            function handleRemoveParticipant(event) {
+                if (!event.target.classList.contains('remove-btn')) return;
+
+                const nameToRemove = event.target.dataset.name;
+                const selectedActivityCellId = activitySelect.value;
+                
+                if (!nameToRemove || !selectedActivityCellId) return;
+
+                const participantsCell = document.getElementById(selectedActivityCellId);
+                const participantLIs = participantsCell.querySelectorAll('ol > li');
+
+                participantLIs.forEach(li => {
+                    if (li.textContent.trim() === nameToRemove) {
+                        li.remove();
+                    }
+                });
+                
+                displayParticipants();
+            }
+
+            function resetParticipantView() {
+                participantManagementArea.classList.add('hidden');
+                addParticipantForm.classList.add('hidden');
+                participantsList.innerHTML = '';
+                participantsPlaceholder.textContent = 'Seleccione una actividad para ver los participantes.';
+                participantsPlaceholder.classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
